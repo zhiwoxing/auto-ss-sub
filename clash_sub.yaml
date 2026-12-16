@@ -26,65 +26,65 @@ dns:
     - https://doh.pub/dns-query
 
 proxies:
-  - name: "美国1"
-    type: ss
-    server: "47.77.224.77"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
-    udp: true
-  - name: "韩国2"
-    type: ss
-    server: "47.250.231.20"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
-    udp: true
-  - name: "美国3"
+  - name: "加拿大1"
     type: ss
     server: "100.61.112.253"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "日本4"
+  - name: "韩国2"
     type: ss
-    server: "13.230.227.179"
+    server: "43.207.153.23"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "日本5"
+  - name: "美国3"
     type: ss
-    server: "47.250.235.229"
+    server: "47.77.192.143"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "美国6"
+  - name: "香港4"
     type: ss
-    server: "47.77.202.107"
+    server: "47.250.227.124"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "加拿大7"
+  - name: "美国5"
     type: ss
     server: "98.92.41.242"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
-  - name: "台湾8"
+  - name: "美国6"
     type: ss
-    server: "47.254.243.219"
+    server: "34.220.74.132"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "台湾7"
+    type: ss
+    server: "13.231.4.134"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "日本8"
+    type: ss
+    server: "54.64.247.63"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
   - name: "新加坡9"
     type: ss
-    server: "18.182.10.119"
+    server: "3.113.1.214"
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
@@ -124,14 +124,14 @@ proxy-groups:
     proxies:
       - "♻️ 自动选择"
       - "DIRECT"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -143,14 +143,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -162,14 +162,14 @@ proxy-groups:
       - "🚀 节点选择"
       - "♻️ 自动选择"
       - "🎯 全球直连"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -180,14 +180,14 @@ proxy-groups:
     proxies:
       - "🚀 节点选择"
       - "🎯 全球直连"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -198,14 +198,14 @@ proxy-groups:
     proxies:
       - "🎯 全球直连"
       - "🚀 节点选择"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -216,14 +216,14 @@ proxy-groups:
     proxies:
       - "🚀 节点选择"
       - "🎯 全球直连"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -235,14 +235,14 @@ proxy-groups:
       - "🚀 节点选择"
       - "🎯 全球直连"
       - "♻️ 自动选择"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -279,14 +279,14 @@ proxy-groups:
       - "🚀 节点选择"
       - "🎯 全球直连"
       - "♻️ 自动选择"
-      - "美国1"
+      - "加拿大1"
       - "韩国2"
       - "美国3"
-      - "日本4"
-      - "日本5"
+      - "香港4"
+      - "美国5"
       - "美国6"
-      - "加拿大7"
-      - "台湾8"
+      - "台湾7"
+      - "日本8"
       - "新加坡9"
       - "日本10"
       - "德国11"
@@ -298,14 +298,15 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
+      - "香港4"
   - name: "🇺🇸 美国节点"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
     proxies:
-      - "美国1"
       - "美国3"
+      - "美国5"
       - "美国6"
   - name: "🇨🇳 台湾节点"
     type: url-test
@@ -313,7 +314,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "台湾8"
+      - "台湾7"
   - name: "🇸🇬 狮城节点"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
